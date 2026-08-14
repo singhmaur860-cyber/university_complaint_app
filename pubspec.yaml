@@ -1,0 +1,56 @@
+name: complaint_box
+description: A new Flutter project
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.1.0
+  firebase_auth: ^5.1.0
+  cloud_firestore: ^5.0.1
+  firebase_messaging: ^15.0.1
+  firebase_storage: ^12.0.1
+
+  # Image Picker
+  image_picker: ^1.1.2
+
+  # Charts
+  fl_chart: ^0.66.0
+
+  # Export Features
+  csv: ^5.0.2
+  path_provider: ^2.1.2
+  open_file: ^3.3.2
+  excel: ^2.1.0
+  pdf: ^3.10.7
+
+  # Date Format
+  intl: ^0.19.0
+  rxdart: ^0.27.7
+
+  google_maps_flutter: ^2.5.3
+  geolocator: ^10.1.0
+  url_launcher: ^6.2.5
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/image/staff_complaint_box_monotone_icon_in_powerpoint_pptx_png_and_editable_eps_format_slide01-removebg-preview(1).png
+    - assets/image/images-removebg-preview2.png
+    - assets/image/original-8e151019279d0e9ec6c277c55ffbc9ae-removebg-preview.png
+    - assets/image/orange-orange-logo-with-man-cloud-cloud-background_1226483-3761.avif
+    - assets/image/hostel-building-flat-illustration-colorful-cartoon-geometric-style-white-background-69509715.webp
+    - assets/image/tata-school-bus-yellow-2229463710-da1npzi5.avif
+    - assets/image/university-building-illustration-isolated-white-background_184220-240.avif
